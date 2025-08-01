@@ -1,0 +1,253 @@
+/**:
+  ros__parameters:
+    fulano:  # <-- Namespace of the patient!
+      candidate_0:
+        food_name: 'chicken_breast'
+        gram: 150.0
+        protein_rate: 0.31
+        fiber_rate: 0.0
+      candidate_1:
+        food_name: 'brown_rice'
+        gram: 200.0
+        protein_rate: 0.025
+        fiber_rate: 0.018
+      candidate_2:
+        food_name: 'black_beans'
+        gram: 180.0
+        protein_rate: 0.086
+        fiber_rate: 0.084
+      candidate_3:
+        food_name: 'salmon'
+        gram: 120.0
+        protein_rate: 0.25
+        fiber_rate: 0.0
+      candidate_4:
+        food_name: 'broccoli'
+        gram: 150.0
+        protein_rate: 0.028
+        fiber_rate: 0.026
+      candidate_5:
+        food_name: 'quinoa'
+        gram: 185.0
+        protein_rate: 0.044
+        fiber_rate: 0.027
+      candidate_6:
+        food_name: 'greek_yogurt'
+        gram: 200.0
+        protein_rate: 0.10
+        fiber_rate: 0.0
+      candidate_7:
+        food_name: 'almonds'
+        gram: 30.0
+        protein_rate: 0.21
+        fiber_rate: 0.125
+      candidate_8:
+        food_name: 'eggs'
+        gram: 100.0
+        protein_rate: 0.13
+        fiber_rate: 0.0
+      candidate_9:
+        food_name: 'spinach'
+        gram: 100.0
+        protein_rate: 0.029
+        fiber_rate: 0.022
+      candidate_10:
+        food_name: 'tofu'
+        gram: 150.0
+        protein_rate: 0.08
+        fiber_rate: 0.004
+      candidate_11:
+        food_name: 'oatmeal'
+        gram: 80.0
+        protein_rate: 0.133
+        fiber_rate: 0.104
+      candidate_12:
+        food_name: 'tuna'
+        gram: 100.0
+        protein_rate: 0.29
+        fiber_rate: 0.0
+      candidate_13:
+        food_name: 'lentils'
+        gram: 200.0
+        protein_rate: 0.09
+        fiber_rate: 0.079
+      candidate_14:
+        food_name: 'cottage_cheese'
+        gram: 225.0
+        protein_rate: 0.11
+        fiber_rate: 0.0
+      candidate_15:
+        food_name: 'sweet_potato'
+        gram: 200.0
+        protein_rate: 0.016
+        fiber_rate: 0.03
+      candidate_16:
+        food_name: 'peanut_butter'
+        gram: 32.0
+        protein_rate: 0.25
+        fiber_rate: 0.06
+      candidate_17:
+        food_name: 'beef_steak'
+        gram: 150.0
+        protein_rate: 0.26
+        fiber_rate: 0.0
+      candidate_18:
+        food_name: 'chickpeas'
+        gram: 165.0
+        protein_rate: 0.082
+        fiber_rate: 0.075
+      candidate_19:
+        food_name: 'milk'
+        gram: 250.0
+        protein_rate: 0.034
+        fiber_rate: 0.0
+      candidate_20:
+        food_name: 'avocado'
+        gram: 150.0
+        protein_rate: 0.02
+        fiber_rate: 0.067
+      candidate_21:
+        food_name: 'turkey_breast'
+        gram: 100.0
+        protein_rate: 0.29
+        fiber_rate: 0.0
+      candidate_22:
+        food_name: 'brussels_sprouts'
+        gram: 150.0
+        protein_rate: 0.034
+        fiber_rate: 0.038
+      candidate_23:
+        food_name: 'chia_seeds'
+        gram: 28.0
+        protein_rate: 0.167
+        fiber_rate: 0.344
+      candidate_24:
+        food_name: 'mozzarella'
+        gram: 100.0
+        protein_rate: 0.22
+        fiber_rate: 0.0
+      candidate_25:
+        food_name: 'apple'
+        gram: 180.0
+        protein_rate: 0.003
+        fiber_rate: 0.024
+      candidate_26:
+        food_name: 'pork_chop'
+        gram: 140.0
+        protein_rate: 0.26
+        fiber_rate: 0.0
+      candidate_27:
+        food_name: 'edamame'
+        gram: 155.0
+        protein_rate: 0.111
+        fiber_rate: 0.081
+      candidate_28:
+        food_name: 'banana'
+        gram: 120.0
+        protein_rate: 0.011
+        fiber_rate: 0.026
+      candidate_29:
+        food_name: 'shrimp'
+        gram: 100.0
+        protein_rate: 0.24
+        fiber_rate: 0.0
+      candidate_30:
+        food_name: 'kale'
+        gram: 100.0
+        protein_rate: 0.043
+        fiber_rate: 0.036
+      candidate_31:
+        food_name: 'walnuts'
+        gram: 30.0
+        protein_rate: 0.152
+        fiber_rate: 0.067
+      candidate_32:
+        food_name: 'white_bread'
+        gram: 60.0
+        protein_rate: 0.09
+        fiber_rate: 0.027
+      candidate_33:
+        food_name: 'orange'
+        gram: 150.0
+        protein_rate: 0.009
+        fiber_rate: 0.024
+      candidate_34:
+        food_name: 'tilapia'
+        gram: 130.0
+        protein_rate: 0.26
+        fiber_rate: 0.0
+      candidate_35:
+        food_name: 'green_beans'
+        gram: 125.0
+        protein_rate: 0.018
+        fiber_rate: 0.034
+      candidate_36:
+        food_name: 'pizza_slice'
+        gram: 250.0
+        protein_rate: 0.11
+        fiber_rate: 0.02
+      candidate_37:
+        food_name: 'hamburger'
+        gram: 300.0
+        protein_rate: 0.13
+        fiber_rate: 0.015
+      candidate_38:
+        food_name: 'asparagus'
+        gram: 180.0
+        protein_rate: 0.022
+        fiber_rate: 0.021
+      candidate_39:
+        food_name: 'cheddar_cheese'
+        gram: 80.0
+        protein_rate: 0.25
+        fiber_rate: 0.0
+      candidate_40:
+        food_name: 'pasta'
+        gram: 200.0
+        protein_rate: 0.05
+        fiber_rate: 0.018
+      candidate_41:
+        food_name: 'carrot'
+        gram: 130.0
+        protein_rate: 0.009
+        fiber_rate: 0.028
+      candidate_42:
+        food_name: 'lamb_chop'
+        gram: 140.0
+        protein_rate: 0.25
+        fiber_rate: 0.0
+      candidate_43:
+        food_name: 'cauliflower'
+        gram: 150.0
+        protein_rate: 0.019
+        fiber_rate: 0.02
+      candidate_44:
+        food_name: 'french_fries'
+        gram: 150.0
+        protein_rate: 0.035
+        fiber_rate: 0.039
+      candidate_45:
+        food_name: 'strawberries'
+        gram: 150.0
+        protein_rate: 0.007
+        fiber_rate: 0.02
+      candidate_46:
+        food_name: 'cod_fish'
+        gram: 120.0
+        protein_rate: 0.23
+        fiber_rate: 0.0
+      candidate_47:
+        food_name: 'bell_pepper'
+        gram: 120.0
+        protein_rate: 0.01
+        fiber_rate: 0.017
+      candidate_48:
+        food_name: 'ice_cream'
+        gram: 100.0
+        protein_rate: 0.035
+        fiber_rate: 0.0
+      candidate_49:
+        food_name: 'whole_wheat_bread'
+        gram: 60.0
+        protein_rate: 0.13
+        fiber_rate: 0.069

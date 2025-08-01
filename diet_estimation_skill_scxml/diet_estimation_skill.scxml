@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scxml xmlns="http://www.w3.org/2005/07/scxml" version="1.0" binding="early" xmlns:qt="http://www.qt.io/2015/02/scxml-ext" name="diet_estimation_skill" qt:editorversion="4.15.2" initial="DietEstimationSkill">
+    <qt:editorinfo initialGeometry="334.71;313.33;-20;-20;40;40"/>
+    <state id="DietEstimationSkill">
+        <qt:editorinfo scenegeometry="58.26;40.05;178.86;416.69;311.70;107.24" geometry="58.26;40.05;120.60;376.64;311.70;107.24"/>
+        <datamodel>
+            <data id="actionName" expr="&quot;DietEstimationSkill&quot;"/>
+            <data id="actionGoal" expr="{&quot;operation&quot;:0,&quot;name&quot;:&quot;dummy&quot;}">
+                <qt:editorinfo geometry="26.49;30.57;0;0;0;0"/>
+            </data>
+            <data id="actionType" expr="'diet_estimation_skill_msgs/DietEstimationSkillAction'"/>
+            <data id="actionResult" expr="{}"/>
+            <data id="outcomes" expr="[&quot;outcome&quot;]">
+                <qt:editorinfo geometry="26.52;25.50;0;0;0;0"/>
+            </data>
+        </datamodel>
+        <transition type="external" event="succeeded" target="Final_1"/>
+    </state>
+    <final id="Final_1">
+        <qt:editorinfo scenegeometry="334.71;633.86;314.71;613.86;40;40" geometry="334.71;633.86;-20;-20;40;40"/>
+    </final>
+</scxml>

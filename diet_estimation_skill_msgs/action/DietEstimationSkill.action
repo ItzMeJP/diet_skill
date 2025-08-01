@@ -1,0 +1,13 @@
+#goal definition
+int32 operation
+string name
+---
+#result definition
+int32 percentage
+string skill_status
+string outcome
+
+---
+#feedback
+int32 percentage
+string skill_status

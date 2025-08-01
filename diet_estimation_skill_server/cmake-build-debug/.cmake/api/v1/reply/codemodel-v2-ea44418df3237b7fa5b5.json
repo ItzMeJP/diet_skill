@@ -1,0 +1,97 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-bbe59b73518765752fc8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "diet_estimation_skill_server",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "diet_estimation_skill_server::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-diet_estimation_skill_server-Debug-154f4d624e5b01397f28.json",
+					"name" : "diet_estimation_skill_server",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "diet_estimation_skill_server_headers::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-diet_estimation_skill_server_headers-Debug-967adac7ddc1312aa5d1.json",
+					"name" : "diet_estimation_skill_server_headers",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "diet_estimation_skill_server_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-diet_estimation_skill_server_node-Debug-def8cd470bc9f0591f40.json",
+					"name" : "diet_estimation_skill_server_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "diet_estimation_skill_server_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-diet_estimation_skill_server_uninstall-Debug-2e810b8e6234de5059f9.json",
+					"name" : "diet_estimation_skill_server_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Debug-3eee0f39336824602857.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/joaopedro/ros2_ws/sandbox_ws/src/diet_estimation_skill/diet_estimation_skill_server/cmake-build-debug",
+		"source" : "/home/joaopedro/ros2_ws/sandbox_ws/src/diet_estimation_skill/diet_estimation_skill_server"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

@@ -1,0 +1,12 @@
+skill_name: diet_estimation_skill
+
+server_language: cpp
+
+ros_distro: foxy
+
+goals:
+  operation: int32
+  name: string
+
+outcomes:
+  - outcome

@@ -1,0 +1,4 @@
+# Default goal for diet_estimation_skill action
+# Use with: ros2 action send_goal /DietEstimationSkill diet_estimation_skill_msgs/action/DietEstimationSkill "$(cat default_goal.yaml)"
+operation: 0
+name: "fulano"

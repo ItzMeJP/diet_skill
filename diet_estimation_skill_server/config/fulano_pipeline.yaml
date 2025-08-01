@@ -1,0 +1,10 @@
+/**:
+  ros__parameters:
+    fulano: # <-- Namespace of the patient!
+      pipeline:
+        0_protein_scorer:
+          weight: 10.0
+          threshold: 1.0
+        1_fiber_scorer:
+          weight: 3.0
+          threshold: 10.0

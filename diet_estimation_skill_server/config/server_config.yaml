@@ -1,0 +1,10 @@
+# Configuration file for Diet Estimation Skill Server
+# Used to inherit the node namespace
+/**:
+  ros__parameters:
+    # Verbosity level for ROS logging
+    # Options: DEBUG, INFO, WARN, ERROR, FATAL
+    ros_verbosity_level: "INFO"
+    # Custom log folder path (optional)
+    # If empty, defaults to ~/.ros2/node_name/timestamp
+    log_folder_path: ""
