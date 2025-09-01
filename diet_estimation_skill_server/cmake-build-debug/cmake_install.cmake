@@ -94,14 +94,11 @@ if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/diet_estimation_skill_server/launch" TYPE DIRECTORY FILES
-    "/home/joaopedro/ros2_ws/sandbox_ws/src/diet_estimation_skill/diet_estimation_skill_server/config/"
-    "/home/joaopedro/ros2_ws/sandbox_ws/src/diet_estimation_skill/diet_estimation_skill_server/launch/"
-    )
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/diet_estimation_skill_server/" TYPE DIRECTORY FILES "/home/joaopedro/ros2_ws/sandbox_ws/src/diet_estimation_skill/diet_estimation_skill_server/launch/")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/diet_estimation_skill_server/config" TYPE DIRECTORY FILES "/home/joaopedro/ros2_ws/sandbox_ws/src/diet_estimation_skill/diet_estimation_skill_server/config/")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/diet_estimation_skill_server/" TYPE DIRECTORY FILES "/home/joaopedro/ros2_ws/sandbox_ws/src/diet_estimation_skill/diet_estimation_skill_server/config/")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)

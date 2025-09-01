@@ -6,10 +6,10 @@ project(diet_estimation_skill_server)
 # COMPILER SETTINGS
 #############################################################
 
-# Set C++17 standard if not already set
+# Set C++20 standard if not already set
 # Important for using modern C++ features
 if(NOT CMAKE_CXX_STANDARD)
-  set(CMAKE_CXX_STANDARD 17)
+  set(CMAKE_CXX_STANDARD 20)
 endif()
 
 # Enable compiler warnings to improve code quality
@@ -148,16 +148,13 @@ install(
 )
 
 # Install launch files to make them available for ros2 launch command
-install(DIRECTORY
-        config/
-        launch/
-        DESTINATION share/${PROJECT_NAME}/launch
+install(DIRECTORY launch/
+        DESTINATION share/${PROJECT_NAME}/
 )
 
-# Optional: also install configuration files if needed
-install(DIRECTORY
-        config/
-        DESTINATION share/${PROJECT_NAME}/config
+# Install configuration files if needed
+install(DIRECTORY config/
+        DESTINATION share/${PROJECT_NAME}/
 )
 
 #############################################################
