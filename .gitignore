@@ -3,6 +3,10 @@ build/
 install/
 log/
 
+*/build/
+*/install/
+*/log/
+
 # Colcon
 .colcon/
 
@@ -15,6 +19,7 @@ log/
 # CLion / JetBrains IDEs
 .idea/
 cmake-build-*/
+*/cmake-build-*/
 *.iws
 *.iml
 *.ipr
@@ -25,6 +30,8 @@ atlassian-ide-plugin.xml
 .idea/sonarlint/
 .idea/httpRequests
 .idea/caches/build_file_checksums.ser
+
+cmake-build-debug/
 
 # CMake
 CMakeLists.txt.user

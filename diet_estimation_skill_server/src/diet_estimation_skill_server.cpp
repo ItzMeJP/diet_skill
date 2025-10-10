@@ -465,7 +465,7 @@ namespace diet_estimation_skill
             std::string method_path = patient_name_ + ".pipeline." + method_full_name + ".";
             method->setupMethodConfigurationFromParameterServer(node_, method_path);
             estimationPipelineArrPtr_->push_back(method);
-            RCLCPP_INFO(node_->get_logger(), "Added method at position %d: %s",
+            RCLCPP_INFO(node_->get_logger(), "Added method a\t position %d: %s",
                        order, method_name.c_str());
         }
 
